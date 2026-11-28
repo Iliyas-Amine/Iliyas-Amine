@@ -9,6 +9,17 @@
         "journal"
       ],
       "description": "Technical notes, low-level system exploration, and Debian engineering articles."
+    },
+    "C-MMAP": {
+      "keywords": [
+        "c",
+        "mmap",
+        "graph-database",
+        "systems-programming",
+        "storage-engine",
+        "linux"
+      ],
+      "description": "Designing and building a zero-dependency memory-mapped graph database engine from scratch in C."
     }
   },
   "articles": {
@@ -92,6 +103,65 @@
         "patching",
         "ligatures",
         "boxdraw"
+      ]
+    },
+    "C-MMAP_0": {
+      "title": "Usage Documentation",
+      "description": "Complete public C API reference, status codes, return structs, and memory-mapping safety warnings for c-mmap-graph.",
+      "keywords": [
+        "c-mmap-graph",
+        "c-api",
+        "documentation",
+        "shared-library",
+        "mmap",
+        "graph-database"
+      ]
+    },
+    "C-MMAP_1": {
+      "title": "01. Making a Graph Database",
+      "description": "Why I decided to write a persistent graph database from scratch in pure C using Linux mmap with zero dependencies.",
+      "keywords": [
+        "c-mmap-graph",
+        "mmap",
+        "c",
+        "graph-database",
+        "zero-dependency",
+        "systems"
+      ]
+    },
+    "C-MMAP_2": {
+      "title": "02. Design Plan",
+      "description": "Binary page layout, 64-byte cache-aligned nodes, chained overflow edge buckets, slab string pools, and intrusive O(1) free-lists.",
+      "keywords": [
+        "c-mmap-graph",
+        "binary-layout",
+        "cache-line",
+        "free-list",
+        "slab-allocator",
+        "data-structures"
+      ]
+    },
+    "C-MMAP_3": {
+      "title": "03. Coding It!",
+      "description": "Implementing sparse mmap files, intrusive allocators, swap-with-last edge compaction, and a hidden-visibility shared library ABI.",
+      "keywords": [
+        "c-mmap-graph",
+        "implementation",
+        "msync",
+        "gcc",
+        "shared-library",
+        "abi"
+      ]
+    },
+    "C-MMAP_4": {
+      "title": "04. Lessons Learned...",
+      "description": "Post-mortem on building a memory-mapped graph engine in C: what worked, subtle bugs, sparse-file gotchas, and what a v2 would change.",
+      "keywords": [
+        "c-mmap-graph",
+        "post-mortem",
+        "lessons-learned",
+        "storage-internals",
+        "c"
       ]
     }
   }
